@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: php-starter-aaa
+owner: alihusains
+package: .
+scaling:
+  mode: single_concurrency
